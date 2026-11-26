@@ -1,13 +1,7 @@
 name: Build and deploy to Azure Container Apps
 
 on:
-  push:
-    branches: [ master ]
-        paths-ignore:
-      - 'DracoStandardSite.Static/**'
-      - 'DracoStandardSite.Shared/**'
-      - 'DracoStandardSite.Export/**'
-      - '.github/workflows/static-site.yml'
+  # Manual only: the public site is now on Cloudflare Pages (static-site.yml).
   workflow_dispatch:
 
 permissions:
